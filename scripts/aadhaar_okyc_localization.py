@@ -8,6 +8,8 @@ Run:  python3 scripts/aadhaar_okyc_localization.py
 import json
 import os
 
+import utils.transport
+import utils.session
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TRANS_DIR = os.path.join(ROOT, "assets", "translations")
 OUT_DIR = os.path.join(ROOT, "scripts", "aadhaar_okyc_lang_payloads")
