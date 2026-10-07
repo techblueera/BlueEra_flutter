@@ -50,10 +50,11 @@ untranslated_messages.txt
 # lib/environment_config.dart
 
 # Envied secrets
-.env
 lib/env.g.dart
 
 # FVM Version Cache
 .fvm/
 lib/features/me/product/widgets/catalog.dart
 ios/Flutter/Secrets.xcconfig
+config.bat
+node_modules
